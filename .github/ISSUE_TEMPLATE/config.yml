@@ -1,1 +1,11 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Orchestration API docs
+    url: https://developer.civitaic.com/orchestration/
+    about: Guides, authentication, the full API reference, and webhooks. Check here before filing.
+  - name: Recipes (ready-to-run examples)
+    url: https://developer.civitaic.com/orchestration/recipes/
+    about: Copy-paste examples for image, video, audio, and text generation.
+  - name: ComfyUI nodes
+    url: https://github.com/civitai/civitai-comfy-nodes
+    about: Run Civitai's cloud recipes as nodes in a local ComfyUI graph.
