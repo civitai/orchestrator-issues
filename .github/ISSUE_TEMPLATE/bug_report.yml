@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a problem you hit while building against the Civitai Orchestrator API.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. The details below help us trace your request and reproduce the problem quickly. Please include request and job IDs, the AIR, and timestamps with a timezone wherever you can.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem you ran into.
+      placeholder: The job returned a 500 error after about 30 seconds.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      description: Describe the behavior you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: List the steps, including the endpoint and request payload, so we can reproduce the issue.
+      placeholder: |
+        1. POST to /v1/consumer/jobs with the payload below
+        2. Poll the job status
+        3. Observe the error
+    validations:
+      required: true
+  - type: input
+    id: request-job-ids
+    attributes:
+      label: Request / Job ID(s)
+      description: One or more IDs that identify the affected request or job.
+      placeholder: Found in the API response body or the job status payload, e.g. job 7f3c... / request abc123
+  - type: input
+    id: model-air
+    attributes:
+      label: Model / AIR
+      description: The model identifier you were using.
+      placeholder: urn:air:sdxl:checkpoint:civitai:101055@128078
+  - type: input
+    id: timestamp
+    attributes:
+      label: Timestamp (with timezone)
+      description: When did this happen? Always include the timezone (UTC preferred).
+      placeholder: 2026-06-15 14:32 UTC
+  - type: input
+    id: client-sdk
+    attributes:
+      label: Client / SDK
+      description: How were you calling the API?
+      placeholder: raw HTTP, civitai SDK (Python), Node fetch, etc.
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context / logs
+      description: Any logs, error messages, response payloads, or other details that might help.
+    validations:
+      required: false
