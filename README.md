@@ -8,10 +8,10 @@ Hit a bug or want a feature? File it here.
 
 ## Before you file
 
-- **Read the docs** — [developer.civitaic.com/orchestration](https://developer.civitaic.com/orchestration/)
-  covers [authentication](https://developer.civitaic.com/orchestration/guide/authentication),
+- **Read the docs** — [developer.civitai.com/orchestration](https://developer.civitai.com/orchestration/)
+  covers [authentication](https://developer.civitai.com/orchestration/guide/authentication),
   submitting work, results & webhooks, and errors & retries.
-- **Check the [recipes](https://developer.civitaic.com/orchestration/recipes/)** —
+- **Check the [recipes](https://developer.civitai.com/orchestration/recipes/)** —
   ready-to-run examples for image, video, audio, and text. Many "how do I…" questions
   are answered here.
 - **Search [existing issues](https://github.com/civitai/orchestrator-issues/issues)** —
@@ -25,7 +25,7 @@ Use a template (bug report or feature request). The more specific you are, the f
 we can help:
 
 - **Request IDs and job IDs** — these let us trace your exact request in our systems.
-- **Model / AIR** — the [AIR URN](https://developer.civitaic.com/site/guide/air) you
+- **Model / AIR** — the [AIR URN](https://developer.civitai.com/site/guide/air) you
   generated with, e.g. `urn:air:sdxl:checkpoint:civitai:101055@128078`.
 - **Timestamps with a timezone** (UTC preferred).
 - **Expected vs. actual** behavior.
@@ -37,14 +37,14 @@ we can help:
 
 ## Building with the orchestrator
 
-- **API reference** — [full endpoint reference](https://developer.civitaic.com/orchestration/reference/)
-  and the [quick start](https://developer.civitaic.com/orchestration/guide/getting-started).
+- **API reference** — [full endpoint reference](https://developer.civitai.com/orchestration/reference/)
+  and the [quick start](https://developer.civitai.com/orchestration/guide/getting-started).
 - **API key** — [create one in your account settings](https://civitai.com/user/account).
 - **ComfyUI nodes** — [`civitai-comfy-nodes`](https://github.com/civitai/civitai-comfy-nodes)
   runs Civitai's cloud recipes as nodes in a local ComfyUI graph (early access). Report
   node-specific bugs there; orchestrator behavior belongs here.
 - **MCP** — drive generation from any MCP-aware agent via the
-  [orchestration MCP](https://developer.civitaic.com/orchestration/mcp/).
+  [orchestration MCP](https://developer.civitai.com/orchestration/mcp/).
 
 ## A note on the templates
 
